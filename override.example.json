@@ -1,0 +1,6 @@
+{
+  "commands": [
+    {"id": "example-1", "action": "block", "room": 402},
+    {"id": "example-2", "action": "clean", "room": 402}
+  ]
+}
